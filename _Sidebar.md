@@ -4,7 +4,7 @@
  * @Author: ShareStuff
  * @Date: 2022-04-29 11:44:27
  * @LastEditors: isharestuff
- * @LastEditTime: 2022-04-29 13:46:08
+ * @LastEditTime: 2022-04-29 16:14:26
 -->
 
 # ShareStuff
@@ -13,8 +13,8 @@
 
 ## Maps
 * [软件](https://github.com/iShareStuff/ShareStuff/wiki/Home)
-  * [Zotero](https://github.com/iShareStuff/ShareStuff/wiki/Zotero)
-  * [Obsidian](https://github.com/iShareStuff/ShareStuff/wiki/Obsidian)
+  * [Zotero](https://github.com/iShareStuff/ShareStuff/wiki/软件/Zotero)
+  * [Obsidian](https://github.com/iShareStuff/ShareStuff/wiki/软件/Obsidian)
 
 
 ## Links
