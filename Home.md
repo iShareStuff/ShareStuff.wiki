@@ -4,7 +4,7 @@
  * @Author: ShareStuff
  * @Date: 2022-04-29 11:38:01
  * @LastEditors: isharestuff
- * @LastEditTime: 2022-04-29 12:50:24
+ * @LastEditTime: 2022-04-29 12:52:22
 -->
 # ShareStuff
 
@@ -26,7 +26,7 @@
   
 ---
 ## 下载
-* ![全平台](https://user-images.githubusercontent.com/61663626/163555125-986cc4ec-ac85-4811-a3d6-05cc47096807.jpg)
+ ![全平台](https://user-images.githubusercontent.com/61663626/163555125-986cc4ec-ac85-4811-a3d6-05cc47096807.jpg)
 
 ---
 ## 建议
