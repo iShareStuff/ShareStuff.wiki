@@ -4,7 +4,7 @@
  * @Author: ShareStuff
  * @Date: 2022-04-29 11:38:01
  * @LastEditors: isharestuff
- * @LastEditTime: 2022-04-29 12:30:14
+ * @LastEditTime: 2022-04-29 12:50:24
 -->
 # ShareStuff
 
@@ -34,9 +34,3 @@
 
 * 欢迎一起交流，学习，分享好文推荐，贡献您的力量。
 
----
-# License
-
-* 本模板发布遵循公共许可证 1.3 c 或更高版本。如果是衍生作品，请务必加入协议声明。
-
----
