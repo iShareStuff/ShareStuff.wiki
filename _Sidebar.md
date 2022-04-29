@@ -4,10 +4,13 @@
  * @Author: ShareStuff
  * @Date: 2022-04-29 11:44:27
  * @LastEditors: isharestuff
- * @LastEditTime: 2022-04-29 13:25:11
+ * @LastEditTime: 2022-04-29 13:46:08
 -->
+
 # ShareStuff
-* [思维导图](https://github.com/iShareStuff/ShareStuff/wiki/Maps.html)
+## Guide
+* [思维导图](https://isharestuff.github.io/ShareStuff/Maps.html)
+
 ## Maps
 * [软件](https://github.com/iShareStuff/ShareStuff/wiki/Home)
   * [Zotero](https://github.com/iShareStuff/ShareStuff/wiki/Zotero)
