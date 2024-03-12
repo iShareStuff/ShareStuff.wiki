@@ -25,8 +25,9 @@
 *  创立的初衷是方便大家学习 😄，前人栽树后人乘凉。
   
 ---
-## 下载
- ![全平台](https://user-images.githubusercontent.com/61663626/163555125-986cc4ec-ac85-4811-a3d6-05cc47096807.jpg)
+## 关注
+![全平台2024](https://github.com/iShareStuff/ShareStuff/assets/61663626/05bfd3ed-218c-4fe1-88af-d46108b25a20)
+
 
 ---
 ## 建议
